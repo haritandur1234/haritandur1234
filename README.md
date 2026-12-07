@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<a href="https://certdirectory.io/profile/hari-tandur?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/hari-tandur.svg?style=card&theme=dark">
+    <img alt="Hari Tandur on CertDirectory" src="https://certdirectory.io/badge/hari-tandur.svg?style=card">
+  </picture>
+</a>
