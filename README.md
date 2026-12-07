@@ -1,4 +1,5 @@
 ## Hi there 👋
+I am a DevOps Engineer passionate about Cloud Native technologies, Kubernetes, automation, and infrastructure reliability. Experienced in managing containerized workloads, CI/CD pipelines, Linux platforms, Infrastructure as Code, monitoring, and security. Focused on enabling efficient, scalable, and secure software delivery across cloud environments.
 
 <!--
 **haritandur1234/haritandur1234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
